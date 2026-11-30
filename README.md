@@ -6,9 +6,9 @@ Fundamentals of Functional Testing (TO00CD53-3002)
 
 ## Group Members
 
-- Henkilö 1
+- Julia Kalliokorpi
 - Emma Botha-Sola
-- Henkilö 3
+- Marika Siltakoski
 
 ---
 
@@ -291,3 +291,17 @@ Responsible for:
 # Expected Outcome
 
 The project should demonstrate that the primary workflows of the Swag Labs application can be reliably automated using Playwright. The automated tests should provide repeatable and maintainable regression coverage for the selected test scenarios.
+
+
+# Test Execution Results (30.11.2026)
+The Playwright test suite was executed using the latest version of the project's main branch.
+Test Run Summary
+
+- Total tests executed: 18
+- Tests passed: 18
+- Tests failed: 0
+- Result: PASS
+Execution Command
+npx playwright test
+Outcome
+All implemented Playwright test cases executed successfully without errors. The results confirm that the automated test suite, page objects, test data, locators, and assertions are functioning as expected in the integrated project version.
