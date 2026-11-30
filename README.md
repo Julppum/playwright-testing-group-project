@@ -68,33 +68,6 @@ Out of scope:
 
 ---
 
-# Project Structure
-
-```text
-playwright-project/
-│
-├── tests/
-│   ├── login.spec.ts
-│   ├── cart.spec.ts
-│   └── checkout.spec.ts
-│
-├── pages/
-│   ├── LoginPage.ts
-│   ├── InventoryPage.ts
-│   ├── CartPage.ts
-│   └── CheckoutPage.ts
-│
-├── test-data/
-│   ├── users.ts
-│   └── checkoutData.ts
-│
-├── playwright.config.ts
-│
-└── README.md
-```
-
----
-
 # Automated Test Cases
 
 | ID | Test Case | Type |
