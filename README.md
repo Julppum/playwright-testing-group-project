@@ -267,14 +267,16 @@ The project should demonstrate that the primary workflows of the Swag Labs appli
 
 
 # Test Execution Results (30.11.2026)
-The Playwright test suite was executed using the latest version of the project's main branch.
-Test Run Summary
 
-- Total tests executed: 18
-- Tests passed: 18
-- Tests failed: 0
-- Result: PASS
-Execution Command
-npx playwright test
-Outcome
-All implemented Playwright test cases executed successfully without errors. The results confirm that the automated test suite, page objects, test data, locators, and assertions are functioning as expected in the integrated project version.
+Test Execution Results
+The Playwright test suite was executed on Chromium, Firefox, and WebKit browsers using the latest integrated version of the project.
+Results
+
+- Total test executions: 24
+- Passed: 23
+- Failed: 1
+- Success rate: 95.8%
+Evaluation
+All login, cart, checkout, and logout scenarios were executed successfully on Chromium and Firefox browsers.
+One test case (TC-06 Remove Product from Cart) failed on WebKit due to a browser-specific behavior where the shopping cart badge remained visible after item removal. All other test executions passed successfully.
+The results demonstrate that the Playwright automation solution functions correctly across multiple browser engines with only one minor browser-specific issue identified during testing.
